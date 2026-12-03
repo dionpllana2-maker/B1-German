@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deutsch B1: Reading & Writing</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f6fa;--surface:#fff;--ink:#14213d;--muted:#55627a;--line:#d5dce8;--accent:#ffc400;--on-accent:#14213d;--ok:#16794a;--okbg:#e2f4ea;--bad:#b3243a;--badbg:#fbe6ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1626;--surface:#16213a;--ink:#eef2fa;--muted:#a3afc6;--line:#2b3956;--ok:#6fd6a0;--okbg:#14382a;--bad:#ff8d9f;--badbg:#431a25}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1626;--surface:#16213a;--ink:#eef2fa;--muted:#a3afc6;--line:#2b3956;--ok:#6fd6a0;--okbg:#14382a;--bad:#ff8d9f;--badbg:#431a25}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif}
+h1,h2,h3,nav button,.opts button,.btn{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:44px 0 8px}
+h1{font-size:clamp(2.6rem,9vw,4.6rem);line-height:1;margin:0;font-weight:800;letter-spacing:-.03em}
+h1 span{background:linear-gradient(transparent 62%,var(--accent) 62%)}
+.sub{color:var(--muted);margin:14px 0 0;max-width:52ch}
+nav{display:flex;gap:6px;margin:26px 0 0;border-bottom:2px solid var(--line)}
+nav button{background:none;border:0;padding:12px 16px;font-size:1rem;font-weight:700;color:var(--muted);cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+nav button[aria-current="true"]{color:var(--ink);border-color:var(--accent)}
+nav button:focus-visible,.opts button:focus-visible,.btn:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+main{padding:30px 0 60px}
+.hero{display:flex;gap:14px;align-items:flex-start;margin:22px 0 0}
+.fox{font-size:3rem;line-height:1;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-5px) rotate(-4deg)}}
+.bub{flex:1;background:var(--surface);border:2px solid var(--line);border-radius:4px 18px 18px 18px;padding:12px 16px}
+.bub p{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-weight:500}
+.bar{height:12px;background:var(--line);border-radius:6px;margin:10px 0 6px;overflow:hidden}
+#xpf{height:100%;width:0;background:linear-gradient(90deg,var(--accent),#ff8a3d);border-radius:6px;transition:width .5s}
+.bub .meta{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+.pt{position:fixed;pointer-events:none;z-index:50;font-size:1.2rem}
+.skill{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:18px 20px;transition:transform .15s}
+.skill:hover{transform:translateY(-3px) rotate(-.4deg)}
+.opts button{transition:transform .12s}.opts button:active{transform:scale(.98)}
+.opts button.ok{animation:pop .35s}.opts button.bad{animation:shake .35s}
+@keyframes pop{50%{transform:scale(1.04)}}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.fc{background:var(--accent);color:var(--on-accent);border-radius:20px;min-height:210px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px;cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;box-shadow:0 6px 0 rgba(0,0,0,.18);user-select:none}
+.fc .w{font-size:2rem;font-weight:800}.fc .x{margin-top:10px;font-family:"Source Serif 4",serif;font-size:1.05rem}
+.row{display:flex;gap:10px;justify-content:center;margin:18px 0;flex-wrap:wrap}
+mark{background:var(--accent);color:var(--on-accent);border-radius:4px;padding:0 3px}
+.hl{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;min-height:60px;white-space:pre-wrap;margin-top:12px}
+.wod{background:var(--surface);border:2px dashed var(--accent);border-radius:14px;padding:14px 18px;margin:16px 0}
+@media (prefers-reduced-motion:reduce){.fox,.opts button.ok,.opts button.bad{animation:none}}
+section[hidden]{display:none}
+h2{font-size:1.9rem;margin:0 0 10px;letter-spacing:-.02em}
+h3{font-size:1.15rem;margin:30px 0 8px}
+p{margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.skill{border-left:5px solid var(--accent);padding:4px 0 4px 16px}
+.skill h3{margin-top:0}
+.btn{background:var(--accent);color:var(--on-accent);border:0;padding:11px 20px;border-radius:8px;font-weight:700;font-size:1rem;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.text{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px 24px;margin:16px 0}
+.text h3{margin:0 0 10px}
+.tip{background:var(--surface);border-left:5px solid var(--accent);padding:12px 16px;margin:16px 0;border-radius:0 8px 8px 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+.q{padding:18px 0;border-bottom:1px solid var(--line)}
+.qt{font-weight:600;margin-bottom:10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opts button{text-align:left;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:8px;padding:10px 14px;font-size:1rem;cursor:pointer}
+.opts button:hover{border-color:var(--muted)}
+.opts button.ok{border-color:var(--ok);background:var(--okbg)}
+.opts button.bad{border-color:var(--bad);background:var(--badbg)}
+.fb{margin:10px 0 0;font-size:.95rem;color:var(--muted)}
+.score{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:1.2rem;margin:18px 0}
+textarea{width:100%;min-height:210px;padding:14px;font:inherit;background:var(--surface);color:var(--ink);border:2px solid var(--line);border-radius:8px;resize:vertical}
+.check{list-style:none;padding:0;margin:14px 0}
+.check li{padding:4px 0 4px 30px;position:relative;color:var(--muted)}
+.check li::before{content:"○";position:absolute;left:4px}
+.check li.on{color:var(--ok)}
+.check li.on::before{content:"✓";font-weight:700}
+details{margin:14px 0}
+summary{cursor:pointer;font-family:"Bricolage Grotesque",sans-serif;font-weight:700}
+pre{white-space:pre-wrap;font:inherit;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Deutsch <span>B1</span></h1>
+<p class="sub">Short texts, quick quizzes and a fox who cheers you on. Earn XP, keep your streak and work your way up to Meister.</p>
+<div class="hero"><div class="fox" aria-hidden="true">🦊</div><div class="bub"><p id="say" aria-live="polite">Hallo! Ich bin Fritz. Answer questions to earn XP and level up.</p><div class="bar"><div id="xpf"></div></div><div class="meta"><span id="lv"></span><span id="xpn"></span><span id="st"></span></div></div></div>
+<nav aria-label="Sections">
+<button data-tab="start">Start</button>
+<button data-tab="reading">Reading</button>
+<button data-tab="writing">Writing</button>
+<button data-tab="connectors">Connectors</button>
+<button data-tab="cards">Cards</button>
+</nav>
+</header>
+<main>
+
+<section id="start">
+<h2>What is B1?</h2>
+<p>B1 is the “independent user” level. You can handle most everyday situations, talk about experiences and plans, and explain your opinion with simple reasons. Reading and writing are two of the four skills tested in exams such as the Goethe-Zertifikat B1.</p>
+<div class="grid">
+<div class="skill"><h3>Reading (Lesen)</h3><p>Understand clear texts about familiar topics: emails, articles, notices, advertisements. You find the main idea and the key details.</p><button class="btn" data-go="reading">Practice reading</button></div>
+<div class="skill"><h3>Writing (Schreiben)</h3><p>Write connected texts: personal emails, short messages, and your opinion. You link ideas with words like <em>weil</em>, <em>obwohl</em> and <em>deshalb</em>.</p><button class="btn" data-go="writing">Practice writing</button></div>
+</div>
+<div class="wod"><strong>Wort des Tages</strong><p id="wod" lang="de" style="margin:6px 0 0"></p></div>
+<div class="tip">Plan: read one text a day, write one short email a week, and take the quizzes again until you score 100%.</div>
+</section>
+
+<section id="reading" hidden>
+<h2>Reading: Lesen</h2>
+<p>At B1 you do not need to understand every word. Read the questions first, skim the text for the main idea, then look for the sentence that answers each question. For true/false tasks, remember the third option: sometimes the text simply does not say.</p>
+<div class="text" lang="de">
+<h3>Lena zieht nach Hamburg</h3>
+<p>Seit drei Monaten arbeitet Lena als Grafikdesignerin in Hamburg. Am Anfang war alles schwierig: Sie kannte niemanden, und die Wohnungssuche hat sehr lange gedauert. Obwohl die Mieten hoch sind, hat sie endlich ein kleines Zimmer in einer WG gefunden. Ihre Mitbewohner, Jonas und Aylin, sind sehr nett. Am Wochenende kochen sie zusammen oder fahren mit dem Fahrrad an die Elbe.</p>
+<p>Im Herbst möchte Lena einen Deutschkurs besuchen, weil sie ihre Grammatik verbessern will. Ihre Eltern in München vermissen sie, aber sie telefonieren jeden Sonntag. Nächstes Jahr will Lena sie besuchen, wenn sie Urlaub bekommt.</p>
+</div>
+<details><summary>Show vocabulary</summary>
+<div class="scroll"><table>
+<tr><td>die Wohnungssuche</td><td>the search for a flat</td></tr>
+<tr><td>die WG (Wohngemeinschaft)</td><td>shared flat</td></tr>
+<tr><td>der Mitbewohner</td><td>flatmate</td></tr>
+<tr><td>vermissen</td><td>to miss (someone)</td></tr>
+<tr><td>der Urlaub</td><td>holiday, time off</td></tr>
+</table></div></details>
+<h3>Quiz: Richtig, falsch oder steht nicht im Text?</h3>
+<div id="qz-read"></div>
+<h3>Text 2: Anzeige (notice)</h3>
+<div class="text" lang="de">
+<h3>Sprachcafé im Stadtteilzentrum</h3>
+<p>Jeden Dienstag von 18 bis 20 Uhr treffen sich Menschen aus der ganzen Welt, um Deutsch zu sprechen. Die Teilnahme kostet nichts, aber man muss sich vorher per E-Mail anmelden. Getränke und Kuchen kann man vor Ort kaufen. Wer möchte, kann einen Text oder ein Spiel mitbringen.</p>
+<p>Im Dezember findet das Treffen wegen der Feiertage nur am 3. und 10. statt. Das Zentrum ist mit der Buslinie 12 zu erreichen. Parkplätze gibt es leider nicht.</p>
+</div>
+<div id="qz-read2"></div>
+<h3>Text 3: Meinungen (opinions)</h3>
+<div class="text" lang="de">
+<h3>Homeoffice: Fluch oder Segen?</h3>
+<p>Seit der Pandemie arbeiten viele Menschen zumindest einige Tage pro Woche von zu Hause. Tim, 34, Softwareentwickler, ist begeistert: „Ich spare jeden Tag zwei Stunden Fahrzeit und kann mich besser konzentrieren.“ Seine Kollegin Sara dagegen vermisst das Büro. Sie sagt, dass ihr der Kontakt zu den Kollegen fehlt und dass sie zu Hause schlecht abschalten kann.</p>
+<p>Ihr Chef hat deshalb einen Kompromiss vorgeschlagen: zwei Tage im Büro, drei Tage zu Hause. Beide sind damit zufrieden, auch wenn Tim lieber noch seltener ins Büro kommen würde.</p>
+</div>
+<div id="qz-read3"></div>
+</section>
+
+<section id="writing" hidden>
+<h2>Writing: Schreiben</h2>
+<p>A good B1 text has a greeting, clear content points, connected sentences and a closing. Examiners reward correct word order and variety, so use connectors instead of many short sentences.</p>
+<h3>Key connectors</h3>
+<div class="scroll"><table>
+<tr><th>Word</th><th>Meaning</th><th>Word order</th></tr>
+<tr><td>weil, obwohl, dass, wenn</td><td>because, although, that, if</td><td>Verb goes to the end: <em>…, weil ich müde bin.</em></td></tr>
+<tr><td>deshalb, deswegen, trotzdem</td><td>therefore, despite that</td><td>Verb comes second: <em>Deshalb bleibe ich zu Hause.</em></td></tr>
+<tr><td>und, aber, oder, denn</td><td>and, but, or, because</td><td>No change in word order.</td></tr>
+</table></div>
+<h3>Quiz: Grammatik</h3>
+<div id="qz-write"></div>
+<h3>Quiz 2: Prepositions, cases and more</h3>
+<div id="qz-write2"></div>
+<h3>Useful phrases</h3>
+<div class="scroll"><table lang="de">
+<tr><th>Purpose</th><th>Phrases</th></tr>
+<tr><td>Give an opinion</td><td>Ich finde, dass … / Meiner Meinung nach … / Ich glaube, dass …</td></tr>
+<tr><td>Contrast</td><td>Einerseits …, andererseits … / Trotzdem … / Allerdings …</td></tr>
+<tr><td>Add an idea</td><td>Außerdem … / Darüber hinaus … / Auch …</td></tr>
+<tr><td>Conclude</td><td>Deshalb … / Insgesamt … / Zusammenfassend …</td></tr>
+<tr><td>Open and close an email</td><td>Liebe Anna, / Sehr geehrte Frau Müller, / Viele Grüße / Mit freundlichen Grüßen</td></tr>
+</table></div>
+<h3>Writing task 1: email</h3>
+<p lang="de"><strong>Schreibe eine E-Mail an einen Freund oder eine Freundin (ca. 80 Wörter).</strong> Du hast ein neues Zimmer gefunden. Erzähle, wo es ist und was dir gefällt, und lade deinen Freund oder deine Freundin ein.</p>
+<textarea id="essay" lang="de" aria-label="Your email" placeholder="Hallo …"></textarea>
+<p class="fb" id="wc">0 words</p>
+<ul class="check" id="chk">
+<li data-k="greet">Greeting (Hallo / Liebe / Lieber)</li>
+<li data-k="conn">Connector (weil, obwohl, dass, deshalb)</li>
+<li data-k="invite">Invitation (e.g. Hast du Lust, Möchtest du)</li>
+<li data-k="close">Closing (Viele Grüße / Liebe Grüße / Bis bald)</li>
+<li data-k="len">At least 80 words</li>
+</ul>
+<details><summary>Show a model answer</summary>
+<pre lang="de">Hallo Mia,
+
+ich habe endlich ein neues Zimmer gefunden! Es liegt in Köln, direkt neben dem Park, und das gefällt mir sehr. Obwohl das Zimmer klein ist, ist es hell und gemütlich. Ich wohne mit zwei Studenten zusammen, die sehr freundlich sind. Gestern haben wir zusammen gekocht und lange geredet. Ich glaube, dass wir gute Freunde werden. Hast du Lust, mich am Wochenende zu besuchen? Wir könnten in der Stadt essen gehen, weil es dort viele nette Restaurants gibt. Schreib mir bald, ob du Zeit hast.
+
+Viele Grüße
+Tom</pre></details>
+<h3>Writing task 2: opinion</h3>
+<p lang="de"><strong>Soll man Handys in der Schule verbieten?</strong> Schreibe deine Meinung in einem kurzen Text (ca. 80 Wörter). Nenne Gründe und ein Gegenargument.</p>
+<textarea id="essay2" lang="de" aria-label="Your opinion text" placeholder="Meiner Meinung nach …"></textarea>
+<p class="fb" id="wc2">0 words</p>
+<ul class="check" id="chk2">
+<li data-k="opin">Opinion (Ich finde, Meiner Meinung nach, Ich glaube)</li>
+<li data-k="reas">Reason (weil, denn)</li>
+<li data-k="contra">Counter-argument (einerseits, andererseits, aber, trotzdem)</li>
+<li data-k="end">Conclusion (deshalb, insgesamt, zusammenfassend)</li>
+<li data-k="len">At least 80 words</li>
+</ul>
+<details><summary>Show a model answer</summary>
+<pre lang="de">Meiner Meinung nach sollte man Handys in der Schule nicht komplett verbieten. Einerseits lenken sie im Unterricht ab, weil man ständig Nachrichten bekommt. Andererseits kann man mit dem Handy schnell etwas nachschlagen oder die Eltern erreichen, wenn etwas passiert. Ich finde, dass Schüler im Unterricht ihr Handy ausschalten sollten, aber in der Pause dürfen sie es benutzen. Deshalb halte ich klare Regeln für besser als ein Verbot. Außerdem lernen die Jugendlichen so, verantwortungsvoll mit der Technik umzugehen. Zusammenfassend ist das für alle fair.</pre></details>
+</section>
+
+<section id="connectors" hidden>
+<h2>Konnektoren: Sentence connectors</h2>
+<p>Connectors link ideas and make your German sound like B1 instead of a list of short sentences. What matters most is where the verb goes, so the words are sorted by word order.</p>
+<h3>Connector finder</h3>
+<p>Write or paste German text below. The finder marks every connector it knows and tells you what it means and where the verb goes. You can also type a single word, such as <em>weil</em>, to look it up.</p>
+<textarea id="cf-in" lang="de" style="min-height:110px" aria-label="German text to check" placeholder="Ich lerne Deutsch, weil …"></textarea>
+<div class="row" style="justify-content:flex-start"><button class="btn" id="cf-ex">Try an example</button><button class="btn alt" id="cf-clr">Clear</button></div>
+<div class="hl" id="cf-hl" lang="de" aria-live="polite"></div>
+<div id="cf-list"></div>
+<h3>1. No change in word order: und, aber, oder, denn, sondern</h3>
+<div class="scroll"><table lang="de">
+<tr><td>und</td><td>and</td><td>Ich koche, und er putzt.</td></tr>
+<tr><td>aber</td><td>but</td><td>Das Zimmer ist klein, aber hell.</td></tr>
+<tr><td>oder</td><td>or</td><td>Gehen wir ins Kino, oder bleiben wir zu Hause?</td></tr>
+<tr><td>denn</td><td>because (neutral, verb stays second)</td><td>Ich bin müde, denn ich habe schlecht geschlafen.</td></tr>
+<tr><td>sondern</td><td>but rather (after a negative)</td><td>Er ist nicht krank, sondern nur müde.</td></tr>
+</table></div>
+<h3>2. Verb at the end: weil, dass, obwohl, wenn, als, ob, damit …</h3>
+<div class="scroll"><table lang="de">
+<tr><td>weil</td><td>because</td><td>Ich lerne Deutsch, weil ich hier arbeiten möchte.</td></tr>
+<tr><td>dass</td><td>that</td><td>Ich glaube, dass er recht hat.</td></tr>
+<tr><td>obwohl</td><td>although</td><td>Obwohl es regnet, gehen wir spazieren.</td></tr>
+<tr><td>wenn</td><td>if, whenever</td><td>Wenn ich Zeit habe, rufe ich dich an.</td></tr>
+<tr><td>als</td><td>when (one event in the past)</td><td>Als ich ein Kind war, wohnte ich in Wien.</td></tr>
+<tr><td>ob</td><td>whether, if</td><td>Ich weiß nicht, ob er kommt.</td></tr>
+<tr><td>damit</td><td>so that</td><td>Sie spart Geld, damit sie ein Auto kaufen kann.</td></tr>
+<tr><td>während</td><td>while</td><td>Während ich koche, hört er Musik.</td></tr>
+<tr><td>bevor / nachdem</td><td>before / after</td><td>Nachdem ich gegessen hatte, bin ich gegangen.</td></tr>
+<tr><td>falls</td><td>in case, if</td><td>Ruf mich an, falls du Hilfe brauchst.</td></tr>
+<tr><td>bis</td><td>until</td><td>Ich warte, bis du kommst.</td></tr>
+</table></div>
+<div class="tip"><strong>als or wenn?</strong> Use <em>als</em> for a single event in the past. Use <em>wenn</em> for repeated events (“whenever”), for the present and for the future.</div>
+<h3>3. Verb in second place: deshalb, trotzdem, außerdem …</h3>
+<p>These words fill the first position, so the verb comes next and the subject follows it.</p>
+<div class="scroll"><table lang="de">
+<tr><td>deshalb, deswegen, darum</td><td>therefore</td><td>Ich bin krank. Deshalb bleibe ich zu Hause.</td></tr>
+<tr><td>trotzdem</td><td>nevertheless</td><td>Es regnet. Trotzdem gehen wir spazieren.</td></tr>
+<tr><td>außerdem</td><td>besides, also</td><td>Das Zimmer ist günstig. Außerdem liegt es zentral.</td></tr>
+<tr><td>dann, danach</td><td>then, afterwards</td><td>Zuerst esse ich, danach lerne ich.</td></tr>
+<tr><td>sonst</td><td>otherwise</td><td>Beeil dich, sonst verpasst du den Bus.</td></tr>
+<tr><td>zuerst, schließlich</td><td>first, finally</td><td>Schließlich habe ich eine Wohnung gefunden.</td></tr>
+</table></div>
+<h3>4. Pairs and infinitive groups</h3>
+<div class="scroll"><table lang="de">
+<tr><td>einerseits … andererseits</td><td>on one hand … on the other</td><td>Einerseits ist es teuer, andererseits ist es sehr bequem.</td></tr>
+<tr><td>nicht nur … sondern auch</td><td>not only … but also</td><td>Er ist nicht nur nett, sondern auch klug.</td></tr>
+<tr><td>sowohl … als auch</td><td>both … and</td><td>Ich mag sowohl Tee als auch Kaffee.</td></tr>
+<tr><td>entweder … oder</td><td>either … or</td><td>Wir fahren entweder heute oder morgen.</td></tr>
+<tr><td>weder … noch</td><td>neither … nor</td><td>Ich habe weder Zeit noch Geld.</td></tr>
+<tr><td>um … zu</td><td>in order to</td><td>Ich lerne, um in Deutschland zu studieren.</td></tr>
+<tr><td>ohne … zu</td><td>without …ing</td><td>Er ging, ohne ein Wort zu sagen.</td></tr>
+</table></div>
+<h3>Quiz: Welcher Konnektor passt?</h3>
+<div id="qz-conn"></div>
+</section>
+<section id="cards" hidden>
+<h2>Wortschatz: Cards</h2>
+<p>Twelve useful B1 words. Tap the card to flip it. Press “Kann ich” when you know it (+5 XP) or “Noch mal” to see it again.</p>
+<div class="fc" id="fc" tabindex="0" role="button" aria-label="Flip card"></div>
+<p class="fb" id="fcn" style="text-align:center;margin-top:12px"></p>
+<div class="row"><button class="btn alt" id="again">Noch mal 🔁</button><button class="btn" id="know">Kann ich ✅</button></div>
+</section>
+</main>
+</div>
+<script>
+var reading=[
+{q:"Wie lange arbeitet Lena schon in Hamburg?",o:["Seit einem Monat","Seit drei Monaten","Seit einem Jahr"],a:1,e:"The text says “seit drei Monaten”."},
+{q:"Was war am Anfang schwierig?",o:["Der Job und die Sprache","Wohnung finden und niemanden kennen","Das Wetter und die Miete im Büro"],a:1,e:"She knew nobody and the flat search took very long."},
+{q:"Lena wohnt allein in einer Wohnung.",o:["Richtig","Falsch","Steht nicht im Text"],a:1,e:"She lives in a WG (shared flat) with Jonas and Aylin."},
+{q:"Lena hat einen Freund in Hamburg.",o:["Richtig","Falsch","Steht nicht im Text"],a:2,e:"The text never mentions a boyfriend, so it is not in the text."},
+{q:"Warum will Lena einen Deutschkurs besuchen?",o:["Sie will ihre Grammatik verbessern.","Sie sucht neue Freunde.","Ihr Chef verlangt es."],a:0,e:"“weil sie ihre Grammatik verbessern will”."}];
+var grammar=[
+{q:"Ich bleibe zu Hause, …",o:["weil ich bin krank.","weil ich krank bin.","weil bin ich krank."],a:1,e:"After weil, the verb goes to the end."},
+{q:"Obwohl es regnet, … wir spazieren.",o:["gehen","gehen wir","wir gehen"],a:0,e:"Correct sentence: “Obwohl es regnet, gehen wir spazieren.” After the subordinate clause, the verb comes first in the main clause."},
+{q:"Er sagt, … er morgen kommt.",o:["das","dass","daß"],a:1,e:"The conjunction is spelled dass. “Das” is an article or pronoun."},
+{q:"Gestern … ich ins Kino gegangen.",o:["habe","bin","war"],a:1,e:"Verbs of movement use sein in the Perfekt: bin gegangen."},
+{q:"Wenn ich mehr Zeit …, würde ich reisen.",o:["habe","hatte","hätte"],a:2,e:"Unreal conditions use Konjunktiv II: hätte."},
+{q:"Ich habe viel Arbeit. Deshalb … ich nicht kommen.",o:["ich kann","kann ich","kann"],a:1,e:"After deshalb the verb stays in second place, so the subject follows: kann ich."},
+{q:"Ich helfe … Freund.",o:["meinen","mein","meinem"],a:2,e:"Helfen takes the dative: meinem Freund."}];
+function mount(id,items){
+var box=document.getElementById(id),score=0,done=0;
+var res=document.createElement("p");res.className="score";
+items.forEach(function(it,i){
+var d=document.createElement("div");d.className="q";
+var p=document.createElement("p");p.className="qt";p.lang="de";p.textContent=(i+1)+". "+it.q;
+var ul=document.createElement("div");ul.className="opts";
+var fb=document.createElement("p");fb.className="fb";fb.setAttribute("aria-live","polite");
+it.o.forEach(function(t,j){var b=document.createElement("button");b.textContent=t;b.lang="de";
+b.onclick=function(){if(d.dataset.done)return;d.dataset.done=1;done++;
+if(j===it.a){score++;b.classList.add("ok");fb.textContent="Richtig! "+it.e;win(b)}
+else{b.classList.add("bad");ul.children[it.a].classList.add("ok");fb.textContent="Nicht ganz. "+it.e;lose()}
+if(done===items.length){res.textContent="Ergebnis: "+score+" / "+items.length+(score===items.length?" Sehr gut!":" Try again to improve.");rb.hidden=false;if(score===items.length){S.xp+=20;sv();ui();say("Perfekt! Bonus +20 XP 🎖️");boom(rb)}}};
+ul.appendChild(b)});
+d.append(p,ul,fb);box.appendChild(d)});
+var rb=document.createElement("button");rb.className="btn alt";rb.textContent="Try again";rb.hidden=true;
+rb.onclick=function(){box.innerHTML="";mount(id,items)};
+box.append(res,rb)}
+var read2=[
+{q:"Wann findet das Sprachcafé normalerweise statt?",o:["Dienstagabend","Dienstagmorgen","Jeden Tag"],a:0,e:"“Jeden Dienstag von 18 bis 20 Uhr”."},
+{q:"Man muss für die Teilnahme bezahlen.",o:["Richtig","Falsch","Steht nicht im Text"],a:1,e:"“Die Teilnahme kostet nichts.”"},
+{q:"Was muss man vorher tun?",o:["Einen Text schreiben","Kuchen mitbringen","Sich per E-Mail anmelden"],a:2,e:"“man muss sich vorher per E-Mail anmelden”."},
+{q:"Im Dezember gibt es mehr Treffen als sonst.",o:["Richtig","Falsch","Steht nicht im Text"],a:1,e:"Only two meetings take place in December."},
+{q:"Man kann direkt vor dem Zentrum parken.",o:["Richtig","Falsch","Steht nicht im Text"],a:1,e:"“Parkplätze gibt es leider nicht.”"}];
+var read3=[
+{q:"Warum mag Tim das Homeoffice?",o:["Er hat mehr Kollegen zu Hause.","Er spart Fahrzeit und kann sich besser konzentrieren.","Sein Chef ist zu Hause."],a:1,e:"He saves two hours a day and concentrates better."},
+{q:"Was fehlt Sara im Homeoffice?",o:["Ein guter Computer","Der Kontakt zu den Kollegen","Ein ruhiges Zimmer"],a:1,e:"“dass ihr der Kontakt zu den Kollegen fehlt”."},
+{q:"Welchen Kompromiss schlägt der Chef vor?",o:["Drei Tage im Büro, zwei zu Hause","Jeden Tag im Büro","Zwei Tage im Büro, drei zu Hause"],a:2,e:"Two days in the office, three at home."},
+{q:"Tim würde gern noch weniger ins Büro kommen.",o:["Richtig","Falsch","Steht nicht im Text"],a:0,e:"“auch wenn Tim lieber noch seltener ins Büro kommen würde”."},
+{q:"Was bedeutet „abschalten“ im Text?",o:["Das Licht ausmachen","Sich entspannen und nicht an die Arbeit denken","Den Computer reparieren"],a:1,e:"Here abschalten means to switch off mentally and relax."}];
+var gram2=[
+{q:"Ich interessiere mich … Musik.",o:["an","für","über"],a:1,e:"sich interessieren für + Akkusativ."},
+{q:"Das ist der Mann, … ich gestern getroffen habe.",o:["der","den","dem"],a:1,e:"The relative pronoun is the accusative object, masculine: den."},
+{q:"Ich freue mich … das Wochenende. (it is coming soon)",o:["auf","über","für"],a:0,e:"sich freuen auf = look forward to; sich freuen über = be happy about something present."},
+{q:"Ich gehe zum Bäcker, … Brot zu kaufen.",o:["für","um","damit"],a:1,e:"um … zu + Infinitiv expresses a purpose."},
+{q:"Das Haus … 1990 gebaut.",o:["wurde","hat","ist"],a:0,e:"Passiv Präteritum: wurde + Partizip II."},
+{q:"Er ist größer … sein Bruder.",o:["wie","als","denn"],a:1,e:"Use als after a comparative."},
+{q:"Ich kaufe einen neu… Computer.",o:["neue","neuer","neuen"],a:2,e:"Akkusativ masculine after ein: neuen."},
+{q:"Ich gehe … Arzt.",o:["zum","beim","vom"],a:0,e:"gehen + zu (direction) + dem = zum."},
+{q:"Als ich Kind war, … ich oft im Garten.",o:["spiele","spielte","gespielt"],a:1,e:"Narrative past in writing: Präteritum, spielte."}];
+mount("qz-read",reading);mount("qz-read2",read2);mount("qz-read3",read3);mount("qz-write",grammar);mount("qz-write2",gram2);
+var es=document.getElementById("essay");
+function upd(){var t=es.value,w=(t.trim().match(/\S+/g)||[]).length;
+document.getElementById("wc").textContent=w+" words";
+var r={greet:/\b(hallo|liebe|lieber|hi)\b/i,conn:/\b(weil|obwohl|dass|deshalb|deswegen|trotzdem)\b/i,invite:/(hast du lust|möchtest du|hättest du lust|komm doch|besuch)/i,close:/(viele grüße|liebe grüße|herzliche grüße|bis bald|bis dann)/i};
+document.querySelectorAll("#chk li").forEach(function(li){var k=li.dataset.k;
+li.classList.toggle("on",k==="len"?w>=80:r[k].test(t))})}
+es.addEventListener("input",upd);
+var es2=document.getElementById("essay2");
+es2.addEventListener("input",function(){var t=es2.value,w=(t.match(/\S+/g)||[]).length;
+document.getElementById("wc2").textContent=w+" words";
+var r={opin:/(ich finde|meiner meinung|ich denke|ich glaube|ich meine)/i,reas:/\b(weil|denn|da)\b/i,contra:/(einerseits|andererseits|aber|trotzdem|allerdings)/i,end:/(deshalb|insgesamt|zusammenfassend|deswegen)/i};
+document.querySelectorAll("#chk2 li").forEach(function(li){var k=li.dataset.k;li.classList.toggle("on",k==="len"?w>=80:r[k].test(t))})});
+var S={xp:0,streak:1,day:""};
+function sv(){try{localStorage.setItem("b1",JSON.stringify(S))}catch(e){}}
+try{var s0=JSON.parse(localStorage.getItem("b1")||"null");if(s0)S=s0;var td=new Date().toDateString();if(S.day!==td){var yd=new Date(Date.now()-864e5).toDateString();S.streak=S.day===yd?(S.streak||0)+1:1;S.day=td;sv()}}catch(e){}
+var LV=["Anfänger","Entdecker","Sprecher","Profi","Meister"],good=["Super! 🎉","Genau richtig!","Wunderbar, +10 XP!","Du bist auf Kurs!","Stark! Weiter so!"],bad=["Nicht schlimm. Fehler helfen beim Lernen.","Fast! Lies die Erklärung.","Kein Problem, nächste Frage!"];
+function lvl(){return Math.min(Math.floor(S.xp/50),4)}
+function ui(){var l=lvl();document.getElementById("lv").textContent="Level "+(l+1)+": "+LV[l];document.getElementById("xpn").textContent=S.xp+" XP";document.getElementById("st").textContent="🔥 "+S.streak+(S.streak===1?" day":" days");document.getElementById("xpf").style.width=(l===4?100:(S.xp%50)*2)+"%"}
+function say(t){document.getElementById("say").textContent=t}
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function boom(el){if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;var r=el.getBoundingClientRect();
+[0,1,2,3,4,5,6,7].forEach(function(i){var p=document.createElement("span");p.className="pt";p.textContent=["🎉","⭐","✨","💛"][i%4];p.style.left=r.left+r.width/2+"px";p.style.top=r.top+r.height/2+"px";document.body.appendChild(p);
+var a=Math.random()*6.28,d=50+Math.random()*60;p.animate([{transform:"translate(0,0) scale(1)",opacity:1},{transform:"translate("+Math.cos(a)*d+"px,"+(Math.sin(a)*d-30)+"px) scale(.6)",opacity:0}],{duration:800,easing:"ease-out"});setTimeout(function(){p.remove()},820)})}
+function win(el,n){var o=lvl();S.xp+=n||10;sv();ui();say(lvl()>o?"Level up! Du bist jetzt "+LV[lvl()]+" 🏆":pick(good));boom(el)}
+function lose(){say(pick(bad))}
+var W=[["die Erfahrung","experience","Ich habe viel Erfahrung im Verkauf."],["die Entscheidung","decision","Das war keine leichte Entscheidung."],["sich bewerben","to apply (for a job)","Ich bewerbe mich um eine Stelle als Designerin."],["der Vorschlag","suggestion","Hast du einen Vorschlag für das Wochenende?"],["zufrieden","satisfied, happy","Ich bin mit meinem Zimmer sehr zufrieden."],["anstrengend","tiring, demanding","Die Arbeit war heute sehr anstrengend."],["die Umwelt","environment","Wir sollten besser auf die Umwelt achten."],["verpassen","to miss (a bus, a chance)","Ich habe den Bus verpasst."],["sich entschuldigen","to apologise","Ich möchte mich für die Verspätung entschuldigen."],["der Unterschied","difference","Was ist der Unterschied zwischen „weil“ und „denn“?"],["leider","unfortunately","Leider habe ich keine Zeit."],["gemütlich","cosy","Das Café ist klein, aber gemütlich."]];
+var wi=0,fl=false,fcEl=document.getElementById("fc");
+function fcr(){var w=W[wi];fcEl.innerHTML=fl?'<div class="w">'+w[1]+'</div><div class="x" lang="de"><em>'+w[2]+'</em></div>':'<div class="w" lang="de">'+w[0]+'</div><div class="x">Tap to flip</div>';document.getElementById("fcn").textContent=(wi+1)+" / "+W.length}
+function nx(){wi=(wi+1)%W.length;fl=false;fcr()}
+fcEl.onclick=function(){fl=!fl;fcr()};fcEl.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();fcEl.onclick()}};
+document.getElementById("again").onclick=nx;
+document.getElementById("know").onclick=function(){win(this,5);nx()};
+var dw=W[Math.floor(Date.now()/864e5)%W.length];document.getElementById("wod").innerHTML="<strong>"+dw[0]+"</strong>: "+dw[1]+"<br><em>"+dw[2]+"</em>";
+fcr();ui();
+var conn=[
+{q:"Ich lerne Deutsch, … ich in Berlin arbeiten möchte.",o:["weil","deshalb","trotzdem"],a:0,e:"The verb möchte is at the end, so you need a verb-final connector: weil."},
+{q:"Es regnet. … gehe ich spazieren.",o:["Obwohl","Trotzdem","Weil"],a:1,e:"Trotzdem fills position 1, then comes the verb: Trotzdem gehe ich spazieren."},
+{q:"… ich ein Kind war, wohnte ich in Wien.",o:["Wenn","Als","Ob"],a:1,e:"A single event in the past takes als."},
+{q:"… ich Zeit habe, rufe ich dich an.",o:["Als","Weil","Wenn"],a:2,e:"A condition in the present or future takes wenn."},
+{q:"Ich weiß nicht, … er heute kommt.",o:["dass","ob","damit"],a:1,e:"Use ob for yes/no questions in a subordinate clause (“whether”)."},
+{q:"Ich bin müde, … ich habe schlecht geschlafen.",o:["weil","denn","dass"],a:1,e:"Here the verb habe is in second place, so you need denn. Weil would send the verb to the end."},
+{q:"… ich gegessen hatte, bin ich spazieren gegangen.",o:["Bevor","Während","Nachdem"],a:2,e:"Eating happened first, then the walk: nachdem (after)."},
+{q:"Er ist nicht nur müde, … auch hungrig.",o:["aber","sondern","und"],a:1,e:"The pair is nicht nur … sondern auch."},
+{q:"Sie lernt Deutsch, … in Deutschland zu studieren.",o:["um","damit","weil"],a:0,e:"um … zu + infinitive expresses a purpose when the subject stays the same."},
+{q:"Welcher Satz ist richtig?",o:["Obwohl er krank ist, geht er zur Arbeit.","Obwohl er ist krank, geht er zur Arbeit.","Obwohl er krank ist, er geht zur Arbeit."],a:0,e:"Verb at the end of the obwohl clause, then the verb first in the main clause."}];
+var D={},R={co:["➡️ No change","The word order stays the same."],su:["⤵️ Verb at the end","The conjugated verb moves to the end of the clause."],ad:["2️⃣ Verb second","The verb comes right after the connector, then the subject."]};
+[["co","und and,aber but,oder or,denn because,sondern but rather"],["su","weil because,dass that,obwohl although,wenn if/whenever,als when (past)/than,ob whether,damit so that,während while,bevor before,nachdem after,falls in case,bis until,sodass so that (result),indem by doing,sobald as soon as,solange as long as,seitdem since then"],["ad","deshalb therefore,deswegen therefore,darum therefore,daher therefore,trotzdem nevertheless,dennoch nevertheless,außerdem besides,dann then,danach afterwards,sonst otherwise,zuerst first,schließlich finally,zuletzt lastly,also so/therefore,jedoch however,allerdings however,folglich consequently"]].forEach(function(g){g[1].split(",").forEach(function(s){var i=s.indexOf(" ");D[s.slice(0,i)]=[g[0],s.slice(i+1)]})});
+var PR=[[/einerseits[^.?!]*andererseits/i,"einerseits … andererseits","on one hand … on the other","Both parts are adverbs, so the verb stays in second place.",["einerseits","andererseits"]],[/nicht nur[^.?!]*sondern auch/i,"nicht nur … sondern auch","not only … but also","Both parts add information to the same sentence.",[]],[/sowohl[^.?!]*als auch/i,"sowohl … als auch","both … and","Links two equal items.",["sowohl"]],[/entweder[^.?!]*oder/i,"entweder … oder","either … or","Links two alternatives.",["entweder"]],[/weder[^.?!]*noch/i,"weder … noch","neither … nor","The verb is positive, the negation is in the pair.",["weder"]],[/zwar[^.?!]*aber/i,"zwar … aber","admittedly … but","Zwar admits a point, aber gives the contrast.",["zwar"]],[/\b[Uu]m\b[^.?!]*\bzu [a-zäöüß]+en\b/,"um … zu","in order to","Comma, then zu + infinitive at the end.",[]],[/\b[Oo]hne\b[^.?!]*\bzu [a-zäöüß]+en\b/,"ohne … zu","without …ing","Zu + infinitive at the end.",[]]];
+var cin=document.getElementById("cf-in"),chl=document.getElementById("cf-hl"),cls=document.getElementById("cf-list");
+function row(a,b){var d=document.createElement("div");d.className="q";var p=document.createElement("p");p.className="qt";p.lang="de";p.textContent=a;var c=document.createElement("p");c.className="fb";c.textContent=b;d.append(p,c);cls.appendChild(d)}
+function find(){var t=cin.value,pairs=PR.filter(function(p){return p[0].test(t)}),ex={};
+pairs.forEach(function(p){p[4].forEach(function(k){ex[k]=1})});
+chl.textContent="";cls.textContent="";var seen={},found=[],re=/[A-Za-zÄÖÜäöüß]+/g,last=0,m;
+while((m=re.exec(t))){var lw=m[0].toLowerCase();if(D[lw]||ex[lw]){chl.appendChild(document.createTextNode(t.slice(last,m.index)));var k=document.createElement("mark");k.textContent=m[0];chl.appendChild(k);last=m.index+m[0].length;if(D[lw]&&!seen[lw]){seen[lw]=1;found.push(lw)}}}
+chl.appendChild(document.createTextNode(t.slice(last)));
+found.forEach(function(w){var r=R[D[w][0]];row(w+": "+D[w][1],r[0]+". "+r[1])});
+pairs.forEach(function(p){row(p[1]+": "+p[2],"Pair. "+p[3])});
+if(!t.trim())chl.textContent="Your text will appear here with the connectors marked.";
+else if(!found.length&&!pairs.length)row("No connectors found yet","Try joining two sentences with weil, obwohl or deshalb.")}
+cin.addEventListener("input",find);
+document.getElementById("cf-ex").onclick=function(){cin.value="Ich lerne Deutsch, weil ich in Berlin arbeiten möchte. Obwohl es schwierig ist, mache ich Fortschritte. Außerdem übe ich jeden Tag, damit ich bald besser spreche. Einerseits ist es anstrengend, andererseits macht es Spaß.";find();say("Schau mal, ich habe die Konnektoren gefunden! 🔎")};
+document.getElementById("cf-clr").onclick=function(){cin.value="";find();cin.focus()};
+find();
+mount("qz-conn",conn);
+var tabs=["start","reading","writing","connectors","cards"];
+function show(){var h=location.hash.slice(1);if(tabs.indexOf(h)<0)h="start";
+tabs.forEach(function(t){document.getElementById(t).hidden=t!==h});
+document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-current",b.dataset.tab===h)})}
+document.querySelectorAll("[data-tab],[data-go]").forEach(function(b){b.onclick=function(){location.hash=b.dataset.tab||b.dataset.go;window.scrollTo(0,0)}});
+window.addEventListener("hashchange",show);show();
+</script>
+</body>
+</html>
